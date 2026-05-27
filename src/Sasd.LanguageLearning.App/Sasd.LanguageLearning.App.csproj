@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+
+    <!-- Allows restoring/building Windows-targeted projects on non-Windows build agents. -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sasd.LanguageLearning.Application\Sasd.LanguageLearning.Application.csproj" />
+    <ProjectReference Include="..\Sasd.LanguageLearning.Domain\Sasd.LanguageLearning.Domain.csproj" />
+    <ProjectReference Include="..\Sasd.LanguageLearning.Infrastructure\Sasd.LanguageLearning.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

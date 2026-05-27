@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <!-- Enable modern C# defaults for all projects. -->
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <!-- XML documentation files help to keep the project self-explanatory. -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+    <!-- Avoid noisy warnings for generated XML documentation in early milestones. -->
+    <NoWarn>$(NoWarn);1591</NoWarn>
+  </PropertyGroup>
+</Project>
